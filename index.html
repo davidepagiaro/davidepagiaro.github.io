@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Davide Pagiaro - Portfolio & Contatti</title>
+  <title>Davide Pagiaro – Project Manager | Sviluppo Commerciale &amp; Progettazione Bandi</title>
+  <meta name="description" content="Davide Pagiaro – Project Manager con profilo commerciale e oltre 5 anni di esperienza nel Terzo Settore, finanza agevolata, bandi nazionali ed europei e AI.">
   <!-- Google Fonts: Inter (Same as CV) & Caveat (Handwritten) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
-  
+
   <style>
     /* Reset & Base Styles */
     * {
@@ -16,11 +17,11 @@
       margin: 0;
       padding: 0;
     }
-    
+
     body {
       font-family: 'Inter', sans-serif;
       background: radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%);
-      color: #f1f5f9;
+      color: #ffffff;
       min-height: 100vh;
       display: flex;
       justify-content: center;
@@ -31,7 +32,7 @@
 
     /* Ambient Background Glows */
     .glow-circle-1 {
-      position: absolute;
+      position: fixed;
       width: 300px;
       height: 300px;
       background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, rgba(56, 189, 248, 0) 70%);
@@ -42,7 +43,7 @@
       animation: rotateGlow 20s infinite linear;
     }
     .glow-circle-2 {
-      position: absolute;
+      position: fixed;
       width: 350px;
       height: 350px;
       background: radial-gradient(circle, rgba(30, 58, 138, 0.15) 0%, rgba(30, 58, 138, 0) 70%);
@@ -61,13 +62,14 @@
 
     /* Glassmorphism Container */
     .container {
-      background: rgba(15, 23, 42, 0.75);
+      background: rgba(15, 23, 42, 0.78);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 20px;
       width: 100%;
-      max-width: 600px;
+      min-width: 0;
+      max-width: 620px;
       padding: 30px 25px;
       box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
       z-index: 10;
@@ -94,7 +96,7 @@
       position: relative;
       width: 200px;
       height: 200px;
-      margin-bottom: 15px;
+      margin-bottom: 16px;
     }
     .profile-pic {
       width: 100%;
@@ -120,17 +122,17 @@
       font-weight: 800;
       letter-spacing: -0.5px;
       color: #ffffff;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
     }
 
     /* Subtitle */
     .subtitle {
       font-size: 13px;
       font-weight: 700;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.7px;
       text-transform: uppercase;
-      color: #ffffff;
-      margin-bottom: 15px;
+      color: #38bdf8;
+      margin-bottom: 14px;
       padding: 0 10px;
       line-height: 1.4;
     }
@@ -139,31 +141,29 @@
     .quote-container {
       width: 100%;
       max-width: 540px;
-      margin: 0px auto 18px auto;
+      margin: 0px auto 16px auto;
       padding: 0 10px;
       position: relative;
     }
     .handwritten-quote {
       font-family: 'Caveat', cursive;
-      font-size: 20.5px;
-      line-height: 1.35;
+      font-size: 21px;
+      line-height: 1.32;
       color: #38bdf8;
       text-align: center;
       font-weight: 600;
       letter-spacing: 0.2px;
     }
-
-    /* Span wrapper to prevent wrapping of the word "campo" */
     .nowrap-span {
       white-space: nowrap;
     }
 
     /* Profile Description */
     .profile-desc {
-      font-size: 12px;
-      line-height: 1.55;
+      font-size: 13px;
+      line-height: 1.6;
       color: #ffffff;
-      max-width: 500px;
+      max-width: 530px;
       margin-bottom: 20px;
       text-align: center;
     }
@@ -173,7 +173,7 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 10px;
-      margin-bottom: 25px;
+      margin-bottom: 24px;
     }
 
     .social-btn {
@@ -187,8 +187,8 @@
       font-size: 12.5px;
       color: #ffffff;
       text-decoration: none;
-      background: rgba(30, 41, 59, 0.45);
-      border: 1px solid rgba(255, 255, 255, 0.05);
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       transition: all 0.25s ease;
     }
     .social-btn svg {
@@ -222,25 +222,15 @@
       padding-top: 22px;
     }
 
-    .cv-hub-title {
-      font-size: 15px;
-      font-weight: 700;
-      text-align: center;
-      margin-bottom: 15px;
-      color: #f8fafc;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
     /* Tab Buttons */
     .tabs {
       display: flex;
       gap: 6px;
       margin-bottom: 15px;
-      background: rgba(15, 23, 42, 0.6);
+      background: rgba(15, 23, 42, 0.65);
       padding: 4px;
       border-radius: 10px;
-      border: 1px solid rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.06);
       overflow-x: auto;
       scrollbar-width: none;
       -ms-overflow-style: none;
@@ -255,33 +245,38 @@
       padding: 10px 8px;
       border: none;
       background: none;
-      color: #94a3b8;
+      color: #ffffff;
       font-weight: 700;
       font-size: 11.5px;
       cursor: pointer;
       border-radius: 7px;
       transition: all 0.2s ease;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.45px;
       text-align: center;
       white-space: normal;
       display: flex;
       align-items: center;
       justify-content: center;
       line-height: 1.2;
+      opacity: 0.8;
+    }
+    .tab-btn:hover {
+      opacity: 1;
     }
     .tab-btn.active {
       background: #38bdf8;
       color: #0f172a;
+      opacity: 1;
       box-shadow: 0 3px 8px rgba(56, 189, 248, 0.25);
     }
 
     /* Tab Content Box */
     .tab-content-container {
-      background: rgba(30, 41, 59, 0.2);
+      background: rgba(30, 41, 59, 0.25);
       border-radius: 12px;
       padding: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.05);
       min-height: 300px;
       position: relative;
     }
@@ -299,93 +294,100 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Tab Content Styling */
-    .timeline-item {
-      position: relative;
-      padding-left: 15px;
-      border-left: 2px solid rgba(56, 189, 248, 0.3);
-      margin-bottom: 18px;
-    }
-    .timeline-item:last-child {
-      margin-bottom: 0;
-    }
-    .timeline-item::after {
-      content: '';
-      position: absolute;
-      left: -5px;
-      top: 4px;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #38bdf8;
-      border: 2px solid #0f172a;
-    }
-    .time-title {
-      font-weight: 700;
-      font-size: 14px;
-      color: #f8fafc;
-      line-height: 1.3;
-    }
-    .time-subtitle {
+    .timeline-hint {
       font-size: 11px;
       color: #38bdf8;
-      font-weight: 600;
-      margin-bottom: 4px;
+      margin-bottom: 10px;
+      text-align: right;
+      opacity: 0.9;
     }
-    .time-desc {
-      font-size: 12px;
-      line-height: 1.5;
-      color: #94a3b8;
-      text-align: justify;
+
+    .timeline-group-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #38bdf8;
+      margin: 18px 0 8px 0;
+      padding-bottom: 4px;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .timeline-group-label:first-of-type {
+      margin-top: 4px;
     }
 
     /* Skills Content Layout */
     .skills-grid {
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
     }
     .skill-section {
-      background: rgba(30, 41, 59, 0.25);
-      border: 1px solid rgba(255, 255, 255, 0.03);
+      background: rgba(30, 41, 59, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.06);
       border-radius: 10px;
-      padding: 12px;
-      margin-bottom: 5px;
-    }
-    .skill-section:last-child {
-      margin-bottom: 0;
+      padding: 13px;
     }
     .skill-sec-title {
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 800;
       color: #38bdf8;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
-      margin-bottom: 6px;
-      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+      letter-spacing: 0.75px;
+      margin-bottom: 7px;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
       padding-bottom: 4px;
     }
     .skill-sec-desc {
-      font-size: 12px;
-      line-height: 1.5;
-      color: #94a3b8;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #ffffff;
       margin-bottom: 6px;
-      text-align: justify;
+      text-align: left;
+    }
+    .skill-sec-desc:last-child {
+      margin-bottom: 0;
     }
     .skill-badge-container {
       display: flex;
       flex-wrap: wrap;
-      gap: 5px;
+      gap: 6px;
       margin-top: 8px;
     }
     .skill-badge {
-      font-size: 11px;
+      font-size: 11.5px;
       font-weight: 600;
-      background: rgba(56, 189, 248, 0.1);
-      color: #38bdf8;
-      padding: 4px 8px;
+      background: #1e293b;
+      color: #ffffff;
+      padding: 4px 9px;
       border-radius: 6px;
-      border: 1px solid rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+    .skill-sub-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #38bdf8;
+      margin-top: 10px;
+      margin-bottom: 4px;
+    }
+    .lang-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      color: #ffffff;
+      padding: 4px 0;
+    }
+    .cefr-pill {
+      background: #1e293b;
+      color: #38bdf8;
+      border: 1px solid #38bdf8;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 11px;
+      font-weight: 700;
     }
 
     /* Action Download Button */
@@ -397,11 +399,11 @@
     .download-btn {
       display: flex;
       align-items: center;
-      gap: 6px;
-      padding: 10px 24px;
+      gap: 7px;
+      padding: 12px 26px;
       border-radius: 25px;
       font-weight: 700;
-      font-size: 12px;
+      font-size: 12.5px;
       color: #0f172a;
       background: #38bdf8;
       border: none;
@@ -419,8 +421,8 @@
       background: #56c8fc;
     }
     .download-btn svg {
-      width: 14px;
-      height: 14px;
+      width: 15px;
+      height: 15px;
       fill: currentColor;
     }
 
@@ -431,7 +433,7 @@
     }
 
     /* Mobile Responsive Optimizations */
-    @media (max-width: 480px) {
+    @media (max-width: 560px) {
       body {
         padding: 10px;
       }
@@ -440,8 +442,8 @@
         border-radius: 16px;
       }
       .profile-pic-container {
-        width: 160px;
-        height: 160px;
+        width: 165px;
+        height: 165px;
       }
       .social-links {
         grid-template-columns: repeat(3, 1fr);
@@ -456,19 +458,25 @@
         font-size: 26px;
       }
       .subtitle {
-        font-size: 11px;
+        font-size: 11.5px;
       }
       .handwritten-quote {
-        font-size: 17.5px;
+        font-size: 18px;
         line-height: 1.4;
       }
       .profile-desc {
-        font-size: 11.5px;
+        font-size: 12px;
+      }
+      .tabs {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 6px;
+        overflow-x: visible;
       }
       .tab-btn {
-        font-size: 10.5px;
-        padding: 12px 6px; /* Increased mobile touch target padding to 12px 6px as recommended */
-        min-width: 85px;
+        font-size: 11px;
+        padding: 11px 6px;
+        min-width: 0;
       }
       .tab-content-container {
         padding: 12px;
@@ -476,41 +484,41 @@
     }
 
     /* Connected Timeline with Hover & Mobile Touch support */
-    #esperienze {
-      padding-left: 10px;
+    .timeline-list {
+      padding-left: 8px;
       position: relative;
     }
-    
+
     .timeline-item {
       position: relative;
-      padding-left: 26px;
-      border-left: 2px solid rgba(56, 189, 248, 0.3);
+      padding-left: 24px;
+      border-left: 2px solid rgba(56, 189, 248, 0.35);
       margin-bottom: 0px;
-      padding-top: 12px;
-      padding-bottom: 12px;
+      padding-top: 11px;
+      padding-bottom: 11px;
       transition: all 0.2s ease;
       cursor: pointer;
     }
-    
+
     .timeline-item:last-child {
       border-left: 2px solid transparent;
-      padding-bottom: 0px;
+      padding-bottom: 4px;
     }
-    
+
     .timeline-item:last-child::before {
       content: '';
       position: absolute;
       left: -2px;
       top: 0;
       height: 17px;
-      border-left: 2px solid rgba(56, 189, 248, 0.3);
+      border-left: 2px solid rgba(56, 189, 248, 0.35);
     }
-    
+
     .timeline-item::after {
       content: '';
       position: absolute;
       left: -6px;
-      top: 17px;
+      top: 16px;
       width: 10px;
       height: 10px;
       border-radius: 50%;
@@ -519,8 +527,7 @@
       transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
       z-index: 2;
     }
-    
-    /* Hover effects for Desktop only */
+
     @media (hover: hover) {
       .timeline-item:hover::after {
         background: #ffffff;
@@ -531,60 +538,59 @@
         color: #ffffff;
       }
     }
-    
-    /* Click/Active state (works on both Mobile touch and Desktop click) */
+
     .timeline-item.active::after {
       background: #ffffff;
       transform: scale(1.3);
       box-shadow: 0 0 8px rgba(56, 189, 248, 0.8);
     }
-    
+
     .timeline-item.active .time-title {
       color: #ffffff;
     }
-    
+
     .timeline-item .time-title {
-      font-size: 16px;
+      font-size: 15.5px;
       color: #38bdf8;
       font-weight: 700;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
       transition: color 0.2s ease;
+      line-height: 1.3;
     }
-    
+
     .timeline-item .time-subtitle {
-      font-size: 13.5px;
-      color: #94a3b8;
+      font-size: 13px;
+      color: #ffffff;
       font-weight: 500;
+      opacity: 0.9;
       margin-bottom: 0px;
     }
-    
+
     .timeline-item .time-desc {
       max-height: 0;
       overflow: hidden;
       opacity: 0;
       transition: max-height 0.4s cubic-bezier(0, 1, 0, 1), opacity 0.3s ease, margin-top 0.3s ease;
       margin-top: 0;
-      font-size: 14.5px;
-      color: #cbd5e1;
-      line-height: 1.5;
-      text-align: left !important;
+      font-size: 13.5px;
+      color: #ffffff;
+      line-height: 1.55;
+      text-align: left;
     }
-    
-    /* Expand on Hover (Desktop) */
+
     @media (hover: hover) {
       .timeline-item:hover .time-desc {
         max-height: 800px;
         opacity: 1;
-        margin-top: 10px;
+        margin-top: 8px;
         transition: max-height 0.4s cubic-bezier(1, 0, 1, 0), opacity 0.3s ease, margin-top 0.3s ease;
       }
     }
-    
-    /* Expand on Click (Mobile & Desktop) */
+
     .timeline-item.active .time-desc {
       max-height: 800px;
       opacity: 1;
-      margin-top: 10px;
+      margin-top: 8px;
       transition: max-height 0.4s cubic-bezier(1, 0, 1, 0), opacity 0.3s ease, margin-top 0.3s ease;
     }
   </style>
@@ -597,40 +603,38 @@
 
   <!-- Main Container -->
   <div class="container">
-    
+
     <!-- Profile Header -->
     <div class="profile-header">
       <div class="profile-pic-container">
         <img src="./foto_profilo.jpg" alt="Davide Pagiaro" class="profile-pic">
       </div>
       <h1 class="name">Davide Pagiaro</h1>
-      <h2 class="subtitle">Project Management, Allestimenti, Logistica & Event Design</h2>
-      
+      <h2 class="subtitle">Project Manager | Sviluppo Commerciale &amp; Progettazione Bandi</h2>
+
       <!-- Handwritten quote -->
       <div class="quote-container">
         <p class="handwritten-quote">
-          "Trasformo idee in progetti, e i progetti in eventi e laboratori<br>
-          ad alto impatto culturale. Scalo l'esecuzione con l'Intelligenza Artificiale,<br>
-          firmo l'autenticità con la creatività e <span class="nowrap-span">l'esperienza sul campo"</span>
+          "Trasformo idee in progetti e bandi ad alto impatto, unendo visione commerciale e concretezza operativa. Scalo l'esecuzione con l'Intelligenza Artificiale, firmo l'autenticità con la creatività e <span class="nowrap-span">l'esperienza sul campo"</span>
         </p>
       </div>
 
-      <!-- Detailed Presentation Profile Text -->
+      <!-- Profile Presentation Text (Synced with CV 4.5) -->
       <p class="profile-desc">
-        Motivato e intraprendente, unisco competenze tecniche, sensibilità estetica e spiccate doti relazionali. Specializzato nella progettazione, pianificazione logistica e gestione allestimenti per eventi, laboratori e contesti ad alta complessità.
+        Project Manager con profilo commerciale e oltre 5 anni di esperienza, in particolare nel Terzo Settore. Ho coordinato oltre 25 tra eventi e laboratori e seguito circa 20 bandi e progetti, il più rilevante del valore di 150.000 €. Gestisco l'intero ciclo progettuale, curando lo sviluppo commerciale e fornendo consulenza strategica per enti e imprese. Coordino team e partner verso risultati misurabili, ottimizzando i flussi di lavoro con l'Intelligenza Artificiale e l'analisi dei dati.
       </p>
     </div>
 
     <!-- Social Links Grid (3 Buttons: LinkedIn, WhatsApp, Email) -->
     <div class="social-links">
       <!-- LinkedIn -->
-      <a href="https://www.linkedin.com/in/davide-pagiaro-2628561bb/" target="_blank" class="social-btn btn-linkedin">
+      <a href="https://www.linkedin.com/in/davide-pagiaro-2628561bb/" target="_blank" rel="noopener noreferrer" class="social-btn btn-linkedin">
         <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
         LinkedIn
       </a>
-      
+
       <!-- WhatsApp -->
-      <a href="https://wa.me/393478216117" target="_blank" class="social-btn btn-whatsapp">
+      <a href="https://wa.me/393478216117" target="_blank" rel="noopener noreferrer" class="social-btn btn-whatsapp">
         <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.729-1.448L0 24zm6.49-4.272l.341.202c1.61.958 3.802 1.501 5.177 1.502 5.378 0 9.754-4.374 9.757-9.75.002-2.584-1.002-5.01-2.826-6.837C17.116 3.02 14.692 2.018 12.11 2.018 6.729 2.018 2.35 6.396 2.348 11.78c-.001 1.849.493 3.655 1.42 5.253l.221.378-1.017 3.712 3.823-1.001zM17.15 13.9c-.3-.15-1.782-.88-2.03-.97-.247-.09-.427-.14-.607.13-.18.27-.697.87-.852 1.05-.157.18-.315.2-.615.05-.3-.15-1.264-.467-2.407-1.485-.89-.792-1.49-1.77-1.665-2.07-.175-.3-.02-.46.13-.61.135-.135.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.025-.53-.075-.15-.607-1.462-.832-2c-.22-.53-.442-.46-.607-.47-.157-.008-.337-.01-.517-.01-.18 0-.472.07-.72.34-.248.27-.945.92-.945 2.25s.967 2.61 1.1 2.79c.135.18 1.9 2.9 4.607 4.07.645.28 1.148.45 1.54.57.65.2 1.24.18 1.71.11.52-.08 1.782-.73 2.03-1.43.25-.7.25-1.29.17-1.42-.08-.13-.3-.2-.6-.35z"/></svg>
         WhatsApp
       </a>
@@ -644,143 +648,190 @@
 
     <!-- CV Interactive Explorer Hub -->
     <div class="cv-hub">
-      
-      <!-- Tabs Navigation (Symmetrical Double-Line Tabs) -->
+
+      <!-- Tabs Navigation -->
       <div class="tabs">
-        <button class="tab-btn active" onclick="openTab(event, 'esperienze')">Esperienze<br>lavorative</button>
-        <button class="tab-btn" onclick="openTab(event, 'competenze')">Competenze &<br>Soft Skills</button>
-        <button class="tab-btn" onclick="openTab(event, 'abilitazioni')">Abilitazioni &<br>Certificazioni</button>
-        <button class="tab-btn" onclick="openTab(event, 'pubblicazioni')">Pubblicazioni</button>
+        <button class="tab-btn active" onclick="openTab(event, 'esperienze')">Esperienze<br>Lavorative</button>
+        <button class="tab-btn" onclick="openTab(event, 'competenze')">Competenze &amp;<br>Formazione</button>
+        <button class="tab-btn" onclick="openTab(event, 'abilitazioni')">Abilitazioni &amp;<br>Certificazioni</button>
+        <button class="tab-btn" onclick="openTab(event, 'pubblicazioni')">Pubblicazioni &amp;<br>Premi</button>
       </div>
 
       <!-- Tab Content Area -->
       <div class="tab-content-container">
-        
+
         <!-- Tab 1: Esperienze -->
         <div id="esperienze" class="tab-pane active">
-          
-          
-          <!-- 1. Fondazione Porto dei Piccoli (2025 - 2026) -->
-          <div class="timeline-item">
-            <h4 class="time-title">Project Manager Bandi & Fundraising</h4>
-            <div class="time-subtitle">Fondazione Porto dei Piccoli | 2025 - 2026</div>
-            <p class="time-desc">Monitoraggio, partecipazione e progettazione di bandi e laboratori, coordinamento delle campagne di raccolta fondi, curando il piano marketing e il PED, promozione social e cura delle relazioni con i principali donors, oltre a partecipare attivamente agli eventi istituzionali di fundraising.</p>
-          </div>
-          
-          <!-- 2. JB Broker, AXA (2021 - 2025) -->
-          <div class="timeline-item">
-            <h4 class="time-title">Consulente Assicurativo - Broker - Commerciale</h4>
-            <div class="time-subtitle">JB Broker, AXA | 2021 - 2025</div>
-            <p class="time-desc">Gestione strategica del portafoglio clienti in regime di Partita IVA, evolvendo il percorso professionale da agente monomandatario a broker assicurativo. Responsabile dello sviluppo commerciale, della negoziazione di contratti complessi e dell'ottimizzazione delle relazioni a lungo termine per la fidelizzazione del parco clienti.</p>
-          </div>
-          
-          <!-- 3. EventStudio (2019 - 2020) -->
-          <div class="timeline-item">
-            <h4 class="time-title">Event Designer & Project Coordinator</h4>
-            <div class="time-subtitle">EventStudio (Savona / Genova) | 2019 - 2020</div>
-            <p class="time-desc">Coordinatore logistico ed Event Designer dedicato al monitoraggio e reperimento fondi tramite bandi comunali, regionali ed europei. Gestisco i progetti dall'ideazione del layout planimetrico al coordinamento sul campo delle squadre di allestimento, fino alla stesura dei report operativi e della rendicontazione economica finale.</p>
+          <div class="timeline-hint">Tocca o passa il cursore su un'esperienza per i dettagli</div>
+
+          <div class="timeline-group-label">Esperienze Professionali Chiave</div>
+          <div class="timeline-list">
+            <!-- 1. Eurita (SET 2026 - OGGI) - Open by default -->
+            <div class="timeline-item active">
+              <h4 class="time-title">Commerciale &amp; Progettista Bandi Nazionali ed Europei</h4>
+              <div class="time-subtitle">Eurita – Startup Consortile Benefit | SET 2026 - OGGI</div>
+              <p class="time-desc">Curo lo sviluppo commerciale, la consulenza strategica e la progettazione su bandi nazionali, regionali ed europei (FESR, fondi diretti UE e fondazioni) per imprese, ETS e PA. Gestisco il monitoraggio delle opportunità di finanza agevolata, l'acquisizione e fidelizzazione clienti, fino alla stesura progettuale, presentazione e coordinamento della rendicontazione.</p>
+            </div>
+
+            <!-- 2. Fondazione Porto dei Piccoli (2025 - 2026) -->
+            <div class="timeline-item">
+              <h4 class="time-title">Project Manager Bandi &amp; Fundraising</h4>
+              <div class="time-subtitle">Fondazione Porto dei Piccoli – Genova | 2025 - 2026</div>
+              <p class="time-desc">Mi sono occupato di monitoraggio, partecipazione e redazione di proposte progettuali su bandi e laboratori educativi. Ho coordinato le campagne di raccolta fondi, gestendo piano marketing, piano editoriale (PED), promozione social, relazioni con i principali donor e partecipazione agli eventi istituzionali di fundraising.</p>
+            </div>
+
+            <!-- 3. JB Broker, AXA (2021 - 2025) -->
+            <div class="timeline-item">
+              <h4 class="time-title">Consulente Assicurativo – Broker – Commerciale</h4>
+              <div class="time-subtitle">JB Broker, AXA – Genova | 2021 - 2025</div>
+              <p class="time-desc">Ho gestito in autonomia lo sviluppo commerciale e il portafoglio clienti, evolvendo il mio percorso da agente monomandatario a broker assicurativo. Ho seguito la negoziazione di contratti complessi e consolidato relazioni consulenziali di lungo periodo per la fidelizzazione del parco clienti.</p>
+            </div>
+
+            <!-- 4. EventStudio (2019 - 2020) -->
+            <div class="timeline-item">
+              <h4 class="time-title">Event Designer &amp; Logistics Assistant</h4>
+              <div class="time-subtitle">EventStudio – Savona / Genova | 2019 - 2020</div>
+              <p class="time-desc">Ho operato come coordinatore logistico ed Event Designer per il monitoraggio e il reperimento fondi tramite bandi comunali, regionali ed europei. Ho gestito i progetti dall'ideazione del layout planimetrico al coordinamento sul campo delle squadre di allestimento, fino ai report operativi e alla rendicontazione economica finale.</p>
+            </div>
+
+            <!-- 5. Festival della Scienza (2008 - OGGI) -->
+            <div class="timeline-item">
+              <h4 class="time-title">Animatore Scientifico, Runner e Proponente</h4>
+              <div class="time-subtitle">Associazione Festival della Scienza – Genova | 2008 - OGGI</div>
+              <p class="time-desc">Ho compiuto un percorso dall'accoglienza alla divulgazione scientifica fino all'ideazione autonoma di laboratori. Dal 2012 gestisco logistica e pre-allestimento di Piazza delle Feste, coordinando spazi, montaggio/smontaggio, pubblico e operatori con rapida risoluzione degli imprevisti sul campo.</p>
+            </div>
           </div>
 
-          <!-- 4. A.S.D. San Giorgio (2015 - OGGI) -->
-          <div class="timeline-item">
-            <h4 class="time-title">Presidente, Co-fondatore & Istruttore Nazionale CONI</h4>
-            <div class="time-subtitle">A.S.D. San Giorgio, A.S.D. Aquila Ferox, A.C. Ars Genova | 2015 - OGGI</div>
-            <p class="time-desc">Co-fondatore e Presidente di diverse associazioni, gestisco la realizzazione e la logistica di spettacoli, eventi e tornei di livello internazionale. Dirigo il fundraising strategico e la ricerca sponsor per il finanziamento delle attività associative, coordinando il settore giovanile come tecnico-istruttore certificato CONI.</p>
-          </div>
-          
-          <!-- 5. Solidarietà e Lavoro (2015 - 2021) - RETAINED AND END DATE CORRECTED -->
-          <div class="timeline-item">
-            <h4 class="time-title">Operatore Museale, Assistenza al Pubblico, Front-Office, Back-Office</h4>
-            <div class="time-subtitle">Solidarietà e Lavoro, Museo Valle Scrivia, UniGe | 2015 - 2021</div>
-            <p class="time-desc">Mi sono occupato del front-office, dell'accoglienza del pubblico e della segreteria tecnica, gestendo l'informatizzazione dell'archivio antincendio di UniGe. In collaborazione con la direzione e la rete associativa, ho inoltre progettato laboratori didattici e l'intera cartellonistica museale, sviluppandone contenuti e veste grafica.</p>
-          </div>
+          <div class="timeline-group-label">Attività Associative &amp; Collaborazioni Complementari</div>
+          <div class="timeline-list">
+            <!-- 6. A.S.D. San Giorgio (2015 - OGGI) -->
+            <div class="timeline-item">
+              <h4 class="time-title">Presidente, Co-fondatore &amp; Istruttore Nazionale CONI</h4>
+              <div class="time-subtitle">A.S.D. San Giorgio, A.S.D. Aquila Ferox, A.C. Ars Genova | 2015 - OGGI</div>
+              <p class="time-desc">Gestisco organizzazione e logistica di spettacoli, eventi e tornei internazionali, dirigendo il fundraising strategico e la ricerca di sponsorizzazioni oltre al coordinamento tecnico del settore giovanile.</p>
+            </div>
 
-          <!-- 6. Comune di Genova (2015 - 2016) -->
-          <div class="timeline-item">
-            <h4 class="time-title">Project Management Assistant</h4>
-            <div class="time-subtitle">Comune di Genova | Servizio Civile Nazionale | 2015 - 2016</div>
-            <p class="time-desc">Progettazione strategica, ideazione e coordinamento del piano di recupero, riqualificazione e valorizzazione del parco urbano (“Progetto Levante”). Sviluppo dell'identità del sito, della promozione e del percorso di visite guidate, con creazione della cartellonistica e del logo ufficiale adottato dal Comune.</p>
-          </div>
+            <!-- 7. Solidarietà e Lavoro (2015 - 2021) -->
+            <div class="timeline-item">
+              <h4 class="time-title">Operatore Museale, Front-Office &amp; Back-Office</h4>
+              <div class="time-subtitle">Solidarietà e Lavoro, Museo Valle Scrivia, UniGe | 2015 - 2021</div>
+              <p class="time-desc">Mi sono occupato del front-office, dell'accoglienza del pubblico e della segreteria tecnica, gestendo l'informatizzazione dell'archivio antincendio di UniGe. In collaborazione con la direzione e la rete associativa, ho inoltre progettato laboratori didattici e la cartellonistica museale.</p>
+            </div>
 
-          <!-- 7. Physique Security (2014 - OGGI) -->
-          <div class="timeline-item">
-            <h4 class="time-title">Operatore e Responsabile del Personale di Sicurezza</h4>
-            <div class="time-subtitle">Physique Security, Agenzia 3S | 2014 - OGGI</div>
-            <p class="time-desc">Ho operato come responsabile della sicurezza per locali, concerti e grandi eventi in contesti ad alto rischio. Ad oggi mi occupo del reclutamento e del coordinamento del personale, della gestione dei flussi e dell'attuazione operativa dei piani di sicurezza.</p>
+            <!-- 8. Comune di Genova (2015 - 2016) -->
+            <div class="timeline-item">
+              <h4 class="time-title">Project Management Assistant</h4>
+              <div class="time-subtitle">Comune di Genova – Servizio Civile Nazionale | 2015 - 2016</div>
+              <p class="time-desc">Ho curato progettazione strategica e coordinamento del piano di riqualificazione del parco urbano ("Progetto Levante"), sviluppando identità visiva, promozione, cartellonistica e logo ufficiale adottato dal Comune.</p>
+            </div>
+
+            <!-- 9. Physique Security (2014 - OGGI) -->
+            <div class="timeline-item">
+              <h4 class="time-title">Operatore e Responsabile del Personale di Sicurezza</h4>
+              <div class="time-subtitle">Physique Security, Agenzia 3S – Collaborazione Saltuaria | 2014 - OGGI</div>
+              <p class="time-desc">Ho operato come responsabile sicurezza per concerti e grandi eventi ad alto rischio; oggi coordino reclutamento e gestione operativa del personale, gestione flussi e attuazione dei piani di sicurezza.</p>
+            </div>
           </div>
-          
-          <!-- 8. Festival della Scienza (2008 - OGGI) -->
-          <div class="timeline-item">
-            <h4 class="time-title">Animatore, Animatore Scientifico, Runner e Proponente</h4>
-            <div class="time-subtitle">Associazione Festival della Scienza (Genova) | 2008 - OGGI</div>
-            <p class="time-desc">All'interno del Festival ho compiuto un percorso di crescita costante, partendo dall'accoglienza fino alla divulgazione scientifica e all'ideazione autonoma di laboratori. Dal 2012 ricopro un ruolo attivo nella logistica, lavorando a stretto contatto con il referente per il pre-allestimento di Piazza delle Feste, curando il montaggio, lo smontaggio e la gestione degli spazi. Grazie a spiccate capacità relazionali, assicuro un'efficace interazione con il pubblico e un fluido coordinamento con i diversi operatori dei laboratori, risolvendo tempestivamente ogni imprevisto sul campo.</p>
-          </div>
-          
         </div>
-        
-        <!-- Tab 2: Competenze & Soft Skills -->
+
+        <!-- Tab 2: Competenze & Formazione -->
         <div id="competenze" class="tab-pane">
           <div class="skills-grid">
-            
-            <!-- Block 1: AI & Automazione Low-Code -->
+
+            <!-- Block 1: Project Management PMI (80 ore - Forma.Temp) -->
             <div class="skill-section">
-              <div class="skill-sec-title">Corso di Specializzazione: AI & Automazione Low-Code</div>
-              <p class="skill-sec-desc">Integrazione avanzata di sistemi e strumenti basati su Intelligenza Artificiale (AI) generativa e prompt engineering avanzato all'interno del Project Management. Focus sullo sviluppo di script e flussi di automazione (Low-Code/No-Code) per accelerare l'esecuzione dei progetti, ottimizzare la gestione dei dati e automatizzare i flussi operativi aziendali complessi.</p>
+              <div class="skill-sec-title">Project Management – Prep. PMI® (80 ore · Forma.Temp)</div>
+              <p class="skill-sec-desc">Corso Forma.Temp valido per l'esame internazionale PMI (PMP®/CAPM®), con specializzazione in Green Social Media Manager: standard di Project Management, criteri ESG e comunicazione digitale sostenibile.</p>
               <div class="skill-badge-container">
-                <span class="skill-badge">AI Integration</span>
-                <span class="skill-badge">Prompt Engineering</span>
-                <span class="skill-badge">Workflow Automation</span>
-                <span class="skill-badge">Automazione & Low-Code</span>
+                <span class="skill-badge">PMI® (PMP®/CAPM®)</span>
+                <span class="skill-badge">Forma.Temp 80 ore</span>
+                <span class="skill-badge">Green Social Media Manager</span>
+                <span class="skill-badge">Criteri ESG</span>
               </div>
             </div>
 
-            <!-- Block 2: Social Media Management Course -->
+            <!-- Block 2: AI & Web Coding (60 ore) -->
             <div class="skill-section">
-              <div class="skill-sec-title">Corso di Specializzazione: Social Media & Ads</div>
-              <p class="skill-sec-desc">Pianificazione, direzione e coordinamento strategico di piani editoriali digitali multicanale (PED) per la valorizzazione del brand. Gestione operativa e strategica di campagne pubblicitarie a pagamento (Social Ads su piattaforme Meta come Facebook e Instagram), con definizione del target, monitoraggio delle metriche di performance e ottimizzazione analitica del ROI.</p>
+              <div class="skill-sec-title">AI &amp; Web Coding (60 ore · Cert. Reg. Liguria)</div>
+              <p class="skill-sec-desc">AI generativa, sistemi agentici e automazione di flussi e dati complessi nel Project Management per accelerare l'esecuzione operativa e ridurre i tempi di analisi.</p>
+              <div class="skill-badge-container">
+                <span class="skill-badge">Antigravity</span>
+                <span class="skill-badge">Claude</span>
+                <span class="skill-badge">Gemini</span>
+                <span class="skill-badge">Sistemi Agentici</span>
+                <span class="skill-badge">Workflow Automation</span>
+              </div>
+            </div>
+
+            <!-- Block 3: Social Media & Ads (60 ore) -->
+            <div class="skill-section">
+              <div class="skill-sec-title">Social Media &amp; Ads (60 ore · Cert. Reg. Liguria)</div>
+              <p class="skill-sec-desc">Direzione del piano editoriale (PED), gestione operativa di campagne sponsorizzate (Ads) su piattaforme Meta e ottimizzazione analitica del ROI di progetto.</p>
               <div class="skill-badge-container">
                 <span class="skill-badge">Social Media Management</span>
-                <span class="skill-badge">Facebook & Instagram Ads</span>
-                <span class="skill-badge">Digital Strategy</span>
+                <span class="skill-badge">Piano Editoriale (PED)</span>
+                <span class="skill-badge">Meta Ads</span>
                 <span class="skill-badge">ROI Analytics</span>
               </div>
             </div>
 
-            <!-- Block 3: Soft Skills -->
+            <!-- Block 4: Software, CRM, CAD & AI Tools -->
             <div class="skill-section">
-              <div class="skill-sec-title">Capacità Personali & Soft Skills</div>
-              <p class="skill-sec-desc"><strong>Problem Solving & Razionalità:</strong> Affronto con metodo e razionalità problematiche diverse, trovando soluzioni in tempi adeguati sia in ambito professionale che personale.</p>
-              <p class="skill-sec-desc"><strong>Dinamismo & Adattabilità:</strong> Persona versatile, capace di adattarsi facilmente e con entusiasmo a gruppi di lavoro eterogenei e multiculturali.</p>
-              <p class="skill-sec-desc"><strong>Teamworking & Leadership:</strong> Solida esperienza nel lavoro di squadra, con attitudine a ricoprire ruoli di coordinamento e responsabilità, rispettando sempre l'autonomia e la dignità del lavoro altrui.</p>
-              <p class="skill-sec-desc"><strong>Comunicazione & Esposizione:</strong> Ottime capacità comunicative sia scritte che verbali, con provata efficacia e padronanza nell'esposizione di fronte al pubblico.</p>
-              <p class="skill-sec-desc"><strong>Resilienza & Proattività:</strong> Obiettivo costante di trasmettere energia positiva e orientamento ai risultati, senza lasciarsi scoraggiare dai problemi.</p>
-              <div class="skill-badge-container">
-                <span class="skill-badge">Problem Solving</span>
-                <span class="skill-badge">Team Leadership</span>
-                <span class="skill-badge">Teamworking</span>
-                <span class="skill-badge">Public Speaking</span>
-                <span class="skill-badge">Comunicazione Efficace</span>
-                <span class="skill-badge">Resilienza & Proattività</span>
-                <span class="skill-badge">Adattabilità</span>
-                <span class="skill-badge">Razionalità & Metodo</span>
+              <div class="skill-sec-title">Software, CRM &amp; Strumenti</div>
+              <div class="skill-sub-label">Office, Dati &amp; CRM</div>
+              <div class="skill-badge-container" style="margin-top: 4px;">
+                <span class="skill-badge">Office</span>
+                <span class="skill-badge">Excel</span>
+                <span class="skill-badge">Google Sheets</span>
+                <span class="skill-badge">HubSpot</span>
               </div>
-            </div>
-
-            <!-- Block 4: Technical & Artistic Skills -->
-            <div class="skill-section">
-              <div class="skill-sec-title">Competenze Tecniche & Grafiche</div>
-              <p class="skill-sec-desc">Ottima padronanza dei software grafici sia raster che vettoriali per impaginazione di tavole tecniche, creazione di loghi, manifesti, locandine, contenuti multimediali e pagine web.</p>
-              <div class="skill-badge-container">
-                <span class="skill-badge">Photoshop</span>
-                <span class="skill-badge">Illustrator</span>
+              <div class="skill-sub-label">AI Tools</div>
+              <div class="skill-badge-container" style="margin-top: 4px;">
+                <span class="skill-badge">Antigravity</span>
+                <span class="skill-badge">Claude</span>
+                <span class="skill-badge">Gemini</span>
+              </div>
+              <div class="skill-sub-label">CAD &amp; Grafica</div>
+              <div class="skill-badge-container" style="margin-top: 4px;">
                 <span class="skill-badge">AutoCAD</span>
                 <span class="skill-badge">SketchUp</span>
                 <span class="skill-badge">Vectorworks</span>
+                <span class="skill-badge">Photoshop</span>
+                <span class="skill-badge">Illustrator</span>
                 <span class="skill-badge">Canva</span>
-                <span class="skill-badge">GIMP</span>
-                <span class="skill-badge">Rhino</span>
-                <span class="skill-badge">Disegno a mano libera</span>
-                <span class="skill-badge">Excel / Word / PPT</span>
+              </div>
+            </div>
+
+            <!-- Block 5: Lingue (CEFR) & Istruzione -->
+            <div class="skill-section">
+              <div class="skill-sec-title">Lingue (Standard CEFR)</div>
+              <div class="lang-row">
+                <span>Italiano (Madrelingua)</span>
+                <span class="cefr-pill">C2</span>
+              </div>
+              <div class="lang-row">
+                <span>Inglese (Buono)</span>
+                <span class="cefr-pill">B2</span>
+              </div>
+            </div>
+
+            <div class="skill-section">
+              <div class="skill-sec-title">Istruzione e Studi</div>
+              <p class="skill-sec-desc"><strong>Laurea Specialistica in Architettura (ciclo unico)</strong> – Università degli Studi di Genova (Iscr. 2006). Percorso universitario interrotto all'ultimo anno; focus specialistico su progettazione, management e sicurezza nei cantieri.</p>
+              <p class="skill-sec-desc"><strong>Diploma di Liceo Artistico sperimentale (Architettura e Design)</strong> – Liceo Artistico Paul Klee, Genova (2001 - 2006). Disegno Tecnico-Artistico e Progettazione.</p>
+            </div>
+
+            <!-- Block 6: Soft Skills -->
+            <div class="skill-section">
+              <div class="skill-sec-title">Soft Skills</div>
+              <div class="skill-badge-container" style="margin-top: 4px;">
+                <span class="skill-badge">Problem Solving</span>
+                <span class="skill-badge">Team Leadership</span>
+                <span class="skill-badge">Sviluppo Commerciale</span>
+                <span class="skill-badge">Negoziazione</span>
+                <span class="skill-badge">Public Speaking</span>
+                <span class="skill-badge">Coordinamento Partner</span>
+                <span class="skill-badge">Adattabilità</span>
               </div>
             </div>
 
@@ -789,75 +840,75 @@
 
         <!-- Tab 3: Abilitazioni & Certificazioni -->
         <div id="abilitazioni" class="tab-pane">
-          
-          <!-- 2025 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Idoneità Tecnica Antincendio (Rischio Alto / Livello 3)</h4>
-            <div class="time-subtitle">Attestato Conseguito ed Attivo (D.M. 02/09/2021) | Aggiornato 2025</div>
-            <p class="time-desc">Idoneità tecnica per la gestione delle emergenze e prevenzione incendi per attività ad alto rischio.</p>
-          </div>
-          
-          <!-- 2021 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Attestato IVASS</h4>
-            <div class="time-subtitle">Intermediazione Assicurativa | Dal 2021</div>
-            <p class="time-desc">Certificato per l'esercizio dell'attività di intermediazione (Quadro E del Registro Unico Intermediari).</p>
-          </div>
+          <div class="timeline-list">
+            <!-- 2021 - IVASS first (matching CV order) -->
+            <div class="timeline-item active">
+              <h4 class="time-title">Attestato IVASS</h4>
+              <div class="time-subtitle">Intermediazione Assicurativa – Quadro E | Dal 2021</div>
+              <p class="time-desc">Certificato per l'esercizio dell'attività di intermediazione assicurativa (Quadro E del Registro Unico Intermediari).</p>
+            </div>
 
-          <!-- 2019 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Istruttore Scherma CONI</h4>
-            <div class="time-subtitle">Qualifica Tecnica Nazionale | Conseguita nel 2019</div>
-            <p class="time-desc">Diploma nazionale per l'insegnamento e la conduzione tecnica delle attività schermistiche giovanili e agonistiche.</p>
+            <!-- 2013 - Albo Prefettizio -->
+            <div class="timeline-item">
+              <h4 class="time-title">Albo Sicurezza Prefettizio</h4>
+              <div class="time-subtitle">Iscrizione all'albo | Dal 2013</div>
+              <p class="time-desc">Iscritto regolarmente all'albo prefettizio con decreto di operatore e responsabile sicurezza.</p>
+            </div>
+
+            <!-- 2012 - Sicurezza Cantieri -->
+            <div class="timeline-item">
+              <h4 class="time-title">Sicurezza Cantieri (UniGe)</h4>
+              <div class="time-subtitle">Università degli Studi di Genova | Sicurezza cantieri temporanei e mobili</div>
+              <p class="time-desc">Certificazione per la sicurezza nei cantieri temporanei e mobili ai sensi del D.Lgs. 81/08.</p>
+            </div>
+
+            <!-- 2019 - CONI -->
+            <div class="timeline-item">
+              <h4 class="time-title">Istruttore Scherma CONI</h4>
+              <div class="time-subtitle">Qualifica Tecnica Nazionale | Conseguita nel 2019</div>
+              <p class="time-desc">Diploma nazionale per l'insegnamento e la conduzione tecnica delle attività schermistiche giovanili e agonistiche.</p>
+            </div>
+
+            <!-- 2025 - Antincendio -->
+            <div class="timeline-item">
+              <h4 class="time-title">Idoneità Tecnica Antincendio</h4>
+              <div class="time-subtitle">Terzo livello (Rischio Alto) | Idoneità 2025</div>
+              <p class="time-desc">Idoneità tecnica per la gestione delle emergenze e prevenzione incendi per attività ad alto rischio (D.M. 02/09/2021).</p>
+            </div>
+
+            <!-- 2013 - Primo Soccorso -->
+            <div class="timeline-item">
+              <h4 class="time-title">Primo Soccorso</h4>
+              <div class="time-subtitle">Attestato D.M. 388/2003 (Gruppi B-C) | Conseguito e rinnovato dal 2013</div>
+              <p class="time-desc">Conseguito e periodicamente rinnovato per la gestione delle emergenze di primo soccorso aziendale.</p>
+            </div>
           </div>
-          
-          <!-- 2013 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Albo Sicurezza Prefettizio</h4>
-            <div class="time-subtitle">Iscrizione Prefettizia | Dal 2013</div>
-            <p class="time-desc">Iscritto regolarmente all'albo prefettizio con decreto di operatore e responsabile sicurezza.</p>
-          </div>
-          
-          <!-- 2013 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Primo Soccorso</h4>
-            <div class="time-subtitle">Attestato D.M. 388/2003 (Gruppi B-C) | Dal 2013</div>
-            <p class="time-desc">Conseguito e periodicamente rinnovato per la gestione delle emergenze di primo soccorso aziendale.</p>
-          </div>
-          
-          <!-- 2012 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Sicurezza Cantieri (UniGe)</h4>
-            <div class="time-subtitle">Facoltà di Ingegneria di Genova | 2012</div>
-            <p class="time-desc">Certificazione per la sicurezza nei cantieri temporanei e mobili (ai sensi del D.Lgs 81/08).</p>
-          </div>
-          
         </div>
 
-        <!-- Tab 4: Pubblicazioni -->
+        <!-- Tab 4: Pubblicazioni & Premi -->
         <div id="pubblicazioni" class="tab-pane">
-          
-          <!-- 2020 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Bando 'EduCare' - Presidenza del Consiglio dei Ministri</h4>
-            <div class="time-subtitle">Progettista & Partner Operativo | 2020</div>
-            <p class="time-desc">Collaborazione con il Comune di Genova per la progettazione e la costituzione di una rete operativa territoriale integrata, ad oggi ancora attiva per attività di coesione sociale ed educazione.</p>
+          <div class="timeline-list">
+            <!-- 2020 -->
+            <div class="timeline-item active">
+              <h4 class="time-title">Bando 'EduCare' – Presidenza del Consiglio dei Ministri</h4>
+              <div class="time-subtitle">Progettista &amp; Partner Operativo | 2020</div>
+              <p class="time-desc">Collaborazione con il Comune di Genova per la progettazione e la costituzione di una rete operativa territoriale integrata, ad oggi ancora attiva per attività di coesione sociale ed educazione.</p>
+            </div>
+
+            <!-- 2012 -->
+            <div class="timeline-item">
+              <h4 class="time-title">Concorso Internazionale 'MICROHOME Architecture Contest'</h4>
+              <div class="time-subtitle">Terzo Classificato Assoluto | 2012</div>
+              <p class="time-desc">Premiato al concorso internazionale di idee per la progettazione di moduli abitativi minimi autosufficienti. Progetto pubblicato con relativo premio in denaro.</p>
+            </div>
+
+            <!-- 2010 -->
+            <div class="timeline-item">
+              <h4 class="time-title">Concorso Internazionale '4th Advanced Architecture Contest'</h4>
+              <div class="time-subtitle">Menzione d'Onore (Quarto Classificato) | 2010</div>
+              <p class="time-desc">Premiato con menzione speciale su scala globale per la progettazione ecocompatibile avanzata. Progetto pubblicato e presentato in sede di conferenza internazionale.</p>
+            </div>
           </div>
-          
-          <!-- 2012 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Concorso Internazionale 'MICROHOME Architecture Contest'</h4>
-            <div class="time-subtitle">Terzo Classificato Assoluto | 2012</div>
-            <p class="time-desc">Premiato al concorso internazionale di idee per la progettazione di moduli abitativi minimi autosufficienti. Progetto pubblicato con relativo premio in denaro.</p>
-          </div>
-          
-          <!-- 2010 -->
-          <div class="timeline-item">
-            <h4 class="time-title">Concorso Internazionale '4th Advanced Architecture Contest'</h4>
-            <div class="time-subtitle">Menzione d'Onore (Quarto Classificato) | 2010</div>
-            <p class="time-desc">Premiato con menzione speciale su scala globale per la progettazione ecocompatibile avanzata. Progetto pubblicato e presentato in sede di conferenza internazionale.</p>
-          </div>
-          
         </div>
 
       </div>
@@ -875,27 +926,20 @@
 
   <script>
     function openTab(evt, tabName) {
-      // Hide all panes
-      var i, tabcontent, tablinks;
-      tabcontent = document.getElementsByClassName("tab-pane");
-      for (i = 0; i < tabcontent.length; i++) {
+      var tabcontent = document.getElementsByClassName("tab-pane");
+      for (var i = 0; i < tabcontent.length; i++) {
         tabcontent[i].classList.remove("active");
       }
-      
-      // Remove active class from buttons
-      tablinks = document.getElementsByClassName("tab-btn");
-      for (i = 0; i < tablinks.length; i++) {
+
+      var tablinks = document.getElementsByClassName("tab-btn");
+      for (var i = 0; i < tablinks.length; i++) {
         tablinks[i].classList.remove("active");
       }
-      
-      // Show current pane and set button active
+
       document.getElementById(tabName).classList.add("active");
       evt.currentTarget.classList.add("active");
     }
 
-
-
-    // Add click events to timeline items immediately (avoiding DOMContentLoaded race conditions)
     (function() {
       var items = document.querySelectorAll(".timeline-item");
       items.forEach(function(item) {
